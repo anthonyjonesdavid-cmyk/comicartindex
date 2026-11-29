@@ -146,12 +146,14 @@ for n,m in SER.items():
   arts_=sorted(set(r['artist'] for r in m))
   yrs=sorted(set(r['year'] for r in m)); yr=str(yrs[0]) if len(yrs)==1 else f'{yrs[0]}–{yrs[-1]}'
   others=' · '.join(f'<a href="../{slug(z)}/">{e(z)}</a>' for z in sorted(SER) if z!=n)
+  _iss=sorted([(num,v) for (sn2,num),v in ISSUES.items() if sn2==n],key=lambda x:(-len(x[1]['rows']),-x[1]['total']))
+  issh=(f'<h2 class=sub>Issues, page by page</h2><div class="pills">' + ''.join(f'<a class="pill" href="{p}issues/{v["slug"]}/">{e(n)} #{num} ({len(v["rows"])} page{"s" if len(v["rows"])>1 else ""})</a>' for num,v in _iss) + '</div>') if _iss else ''
   b=f'''<section><div class="wrap"><div class="crumbs"><a href="../">← All series</a></div><div class="sh"><h1>{e(n)}</h1><span class="rule"></span></div>
 <p class="meta">Original art sales from {e(n)} ({e(m[0]["publisher"])}, art from {yr}), highest price first. Issues: {", ".join("#"+i for i in iss)}.</p>
 <div class="stats s4"><div><b>{len(m)}</b>sales tracked</div><div><b>{money(round(_st.median(r["price"] for r in m)))}</b>median</div><div><b>{money(m[0]["price"])}</b>highest</div><div><b>{money(round(tot))}</b>total</div></div>
 {sponsor(p)}<h2 class=sub>Sales by price</h2>{rowlist_img(m,p)}
 <h2 class=sub>Artists on {e(n)}</h2><div class="pills">{"".join(f'<a class="pill" href="{p}artists/{slug(a)}/">{e(a)}</a>' for a in arts_)}</div>
-<p class="meta yrnav">Other series: {others}</p></div></section>'''
+{issh}<p class="meta yrnav">Other series: {others}</p></div></section>'''
   ti=[r for r in m if r.get('image')]
   og=ogimg('sr-'+slug(n),ti[0]['image'],e(n),'Original comic art prices',f'{len(m)} SALES',money(m[-1]['price'])+'–'+money(m[0]['price']),e(ti[0]['title'][:60])) if ti else 'img/og/default.png'
   bc={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Series','item':'https://comicartindex.com/series/'},{'@type':'ListItem','position':2,'name':n}]}

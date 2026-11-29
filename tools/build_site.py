@@ -43,7 +43,7 @@ def kitform(p):
   return f'<div class="kit"><script async data-uid="5e118f0c3a" src="https://unique-painter-8002.kit.com/5e118f0c3a/index.js"></script><p class="kitcred">Art: Jim Lee &amp; Art Thibert, <a href="{p}sales/x-men-6-psylocke-and-sabretooth-cover-jim-lee/">X-Men #6 cover</a> (1992), sold for $437,500. Image: <a href="https://comics.ha.com/itm/original-comic-art/covers/jim-lee-and-art-thibert-x-men-6-psylocke-and-sabretooth-cover-original-art-marvel-1992-/a/7470-94010.s">Heritage Auctions</a></p></div>'
 def page(title,desc,body,depth,cur='',og='img/og/default.png',url='',head='',ogtype='website',band=True):
   p='../'*depth
-  nav=[('Home',''),('All sales','sales/'),('Artists','artists/'),('Characters','characters/'),('Series','series/'),('Years','years/'),('First appearances','first-appearances/'),('Dealers','dealers/'),('About','about/'),('Free newsletter','subscribe/')]
+  nav=[('Home',''),('All sales','sales/'),('Artists','artists/'),('Characters','characters/'),('Series','series/'),('Issues','issues/'),('Years','years/'),('First appearances','first-appearances/'),('Dealers','dealers/'),('About','about/'),('Free newsletter','subscribe/')]
   navh=''.join(f'<a href="{p}{u}"{" aria-current=page" if cur==n else ""}{" class=nl" if n=="Free newsletter" else ""}>{n}</a>' for n,u in nav)
   bandh=(f'''<section class="band" id="newsletter"><div class="wrap">
 <div class="bandtxt"><h2>Great art. <span>Real prices.</span> Every Friday.</h2>
@@ -93,6 +93,7 @@ def chart(rows):
   return f'<div class="chart"><svg viewBox="0 0 {W} {H}" role="img" aria-label="Sale prices over time (log scale)">{g}{pts}</svg><div class="cap">Each dot is one sale. Price axis is logarithmic.</div></div>'
 def w(path,s):
   os.makedirs(os.path.dirname(f'{R}/{path}'),exist_ok=True); open(f'{R}/{path}','w').write(s)
+exec(open(f'{R}/tools/build_issues.py').read())
 total=sum(r['price'] for r in S)
 recent=sorted(S,key=lambda r:(r['sale_date'],r['price']),reverse=True)[:8]
 withimg=[r for r in S if r.get('image')]
@@ -107,6 +108,7 @@ home=f'''<div class="hero"><div class="wrap"><div class="herotxt">
 <a class="sample" href="subscribe/">Get the free Friday issue →</a></div>
 <div class="pols">{herof}</div></div></div>
 <section><div class="wrap">{sh("Recent sales:","sales/?o=d","View all sales")}<div class="grid g4">{"".join(card(r,"") for r in recent[:4])}</div></div></section>
+{ISSUES_HOME}
 <section><div class="wrap">{sh("Browse by artist:","artists/","View all artists")}<div class="pills">{pills}</div></div></section>
 <section><div class="wrap">{sh("All-time top 10:","sales/#top","Top 25")}{table(S[:10],"",rank=True)}</div></section>
 <script>
@@ -170,7 +172,7 @@ exec(open(f'{R}/tools/build_subscribe.py').read())
 exec(open(f'{R}/tools/build_extra.py').read())
 exec(open(f'{R}/tools/build_debuts.py').read())
 B='https://comicartindex.com/'
-urls=['','sales/','artists/','about/','advertise/','subscribe/']+[f'artists/{slug(a)}/' for a in arts]+EXTRA_URLS
+urls=['','sales/','artists/','about/','advertise/','subscribe/']+[f'artists/{slug(a)}/' for a in arts]+EXTRA_URLS+ISSUE_URLS
 open(f'{R}/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{B}{u}</loc></url>\n' for u in urls)+'</urlset>\n')
 open(f'{R}/robots.txt','w').write(f'User-agent: *\nAllow: /\nSitemap: {B}sitemap.xml\n')
 print(len(S),len(arts))

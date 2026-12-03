@@ -34,8 +34,8 @@
 <url><loc>https://comicartindex.com/artists/dave-gibbons/</loc></url>
 <url><loc>https://comicartindex.com/artists/arthur-adams/</loc></url>
 <url><loc>https://comicartindex.com/artists/george-perez/</loc></url>
-<url><loc>https://comicartindex.com/artists/bill-sienkiewicz/</loc></url>
 <url><loc>https://comicartindex.com/artists/rick-veitch/</loc></url>
+<url><loc>https://comicartindex.com/artists/bill-sienkiewicz/</loc></url>
 <url><loc>https://comicartindex.com/artists/andy-kubert/</loc></url>
 <url><loc>https://comicartindex.com/artists/lynn-varley/</loc></url>
 <url><loc>https://comicartindex.com/artists/robert-crumb/</loc></url>
@@ -67,11 +67,11 @@
 <url><loc>https://comicartindex.com/artists/joe-quesada/</loc></url>
 <url><loc>https://comicartindex.com/artists/bernie-wrightson/</loc></url>
 <url><loc>https://comicartindex.com/artists/tom-morgan/</loc></url>
+<url><loc>https://comicartindex.com/artists/denys-cowan/</loc></url>
 <url><loc>https://comicartindex.com/artists/joe-jusko/</loc></url>
 <url><loc>https://comicartindex.com/artists/will-eisner/</loc></url>
 <url><loc>https://comicartindex.com/artists/mark-bright/</loc></url>
 <url><loc>https://comicartindex.com/artists/brian-bolland/</loc></url>
-<url><loc>https://comicartindex.com/artists/denys-cowan/</loc></url>
 <url><loc>https://comicartindex.com/artists/michael-zulli/</loc></url>
 <url><loc>https://comicartindex.com/artists/larry-stroman/</loc></url>
 <url><loc>https://comicartindex.com/artists/milo-manara/</loc></url>
@@ -80,6 +80,7 @@
 <url><loc>https://comicartindex.com/artists/jean-yves-mitton/</loc></url>
 <url><loc>https://comicartindex.com/artists/steve-rude/</loc></url>
 <url><loc>https://comicartindex.com/artists/mike-parobeck/</loc></url>
+<url><loc>https://comicartindex.com/artists/eric-talbot/</loc></url>
 <url><loc>https://comicartindex.com/artists/jose-luis-garcia-lopez/</loc></url>
 <url><loc>https://comicartindex.com/artists/shawn-mcmanus/</loc></url>
 <url><loc>https://comicartindex.com/artists/richard-corben/</loc></url>
@@ -102,12 +103,13 @@
 <url><loc>https://comicartindex.com/artists/mark-schultz/</loc></url>
 <url><loc>https://comicartindex.com/artists/don-simpson/</loc></url>
 <url><loc>https://comicartindex.com/artists/paul-gulacy/</loc></url>
+<url><loc>https://comicartindex.com/artists/jon-j-muth/</loc></url>
 <url><loc>https://comicartindex.com/artists/klaus-janson/</loc></url>
 <url><loc>https://comicartindex.com/artists/mark-texeira/</loc></url>
-<url><loc>https://comicartindex.com/artists/eric-talbot/</loc></url>
 <url><loc>https://comicartindex.com/artists/art-thibert/</loc></url>
 <url><loc>https://comicartindex.com/artists/steve-epting/</loc></url>
 <url><loc>https://comicartindex.com/artists/liam-sharp/</loc></url>
+<url><loc>https://comicartindex.com/artists/jae-lee/</loc></url>
 <url><loc>https://comicartindex.com/artists/julie-doucet/</loc></url>
 <url><loc>https://comicartindex.com/artists/keith-pollard/</loc></url>
 <url><loc>https://comicartindex.com/artists/james-sherman/</loc></url>
@@ -368,6 +370,11 @@
 <url><loc>https://comicartindex.com/sales/morbius-the-living-vampire-3-story-page-8-ron-wagner/</loc></url>
 <url><loc>https://comicartindex.com/sales/the-question-5-story-page-23-denys-cowan/</loc></url>
 <url><loc>https://comicartindex.com/sales/rascals-in-paradise-2-story-page-1-jim-silke/</loc></url>
+<url><loc>https://comicartindex.com/sales/havok-wolverine-meltdown-3-story-page-jon-j-muth/</loc></url>
+<url><loc>https://comicartindex.com/sales/teenage-mutant-ninja-turtles-17-story-page-27-eric-talbot/</loc></url>
+<url><loc>https://comicartindex.com/sales/namor-the-sub-mariner-31-dr-doom-story-page-21-jae-lee/</loc></url>
+<url><loc>https://comicartindex.com/sales/teenage-mutant-ninja-turtles-24-story-page-37-rick-veitch/</loc></url>
+<url><loc>https://comicartindex.com/sales/the-question-5-story-page-24-denys-cowan/</loc></url>
 <url><loc>https://comicartindex.com/characters/</loc></url>
 <url><loc>https://comicartindex.com/characters/batman/</loc></url>
 <url><loc>https://comicartindex.com/characters/superman/</loc></url>
@@ -455,5 +462,6 @@
 <url><loc>https://comicartindex.com/issues/the-question-5/</loc></url>
 <url><loc>https://comicartindex.com/issues/the-new-mutants-100/</loc></url>
 <url><loc>https://comicartindex.com/issues/deadline-16/</loc></url>
+<url><loc>https://comicartindex.com/issues/teenage-mutant-ninja-turtles-17/</loc></url>
 <url><loc>https://comicartindex.com/issues/teenage-mutant-ninja-turtles-24/</loc></url>
 </urlset>
